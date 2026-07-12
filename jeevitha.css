@@ -1,0 +1,34 @@
+body{
+    background-color:white;
+    font-family:cursive;
+    padding:20px;
+}
+nav{
+    background-color:violet;
+    padding:15px;
+}
+table{
+    border:3px solid white;
+    margin:auto;
+    width:50%;
+    background-color:lightblue;
+    border-collapse:collapse;
+}
+ul{
+    text-align:left;
+    color:coral;
+}
+ol{
+    color:brown;
+}
+form{
+    font-family:fantasy;
+    color:green;
+}
+p1,p2{
+ color:blue;
+ font-family:cursive;
+}
+section,table,ol,ul,p1,p2,h3,h4,h5,p,form{
+    background:greenyellow;
+}
